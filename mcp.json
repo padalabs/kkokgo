@@ -1,0 +1,18 @@
+{
+    "mcpServers": {
+      "supabase": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@supabase/mcp-server-supabase@latest",
+          "--read-only",
+          "--project-ref=<project-ref>"
+        ],
+        "env": {
+          "SUPABASE_ACCESS_TOKEN": "<personal-access-token>"
+        }
+      }
+    }
+  }
+  
+  // env 작업 할거면 ${SUPABASE_ACCESS_TOKEN} 설정해서 환경변수 불러오기 
